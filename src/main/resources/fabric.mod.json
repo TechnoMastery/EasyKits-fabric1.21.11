@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "easykits",
+  "version": "${version}",
+  "name": "EasyKits",
+  "description": "A simple kit mod",
+  "authors": ["Minheur2000"],
+  "contact": {
+    "discord": "https://discord.gg/Hvr5Pa22NW",
+    "homepage": "https://technomastery.github.io/pages/mc-mods/#easykits",
+    "sources": "https://github.com/TechnoMastery/EasyKits-fabric1.21.11/",
+    "issues": "https://github.com/TechnoMastery/EasyKits-fabric1.21.11/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/easykits/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.minheur.easykits.EasyKits"
+    ]
+  },
+  "mixins": [
+    "easykits.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "yamlconfig": ">=19.1.2"
+  },
+  "suggests": {
+    "itemtanks": "*",
+    "craftbycommands": "*"
+  }
+}
